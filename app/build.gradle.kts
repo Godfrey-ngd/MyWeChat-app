@@ -19,12 +19,18 @@ android {
     }
 
     buildTypes {
+        debug {
+            buildConfigField("String", "GATEWAY_URL", "\"http://10.0.2.2:3000\"")
+            buildConfigField("String", "WS_GATEWAY_URL", "\"ws://10.0.2.2:3007/ws\"")
+        }
         release {
             isMinifyEnabled = false
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
+            buildConfigField("String", "GATEWAY_URL", "\"http://10.0.2.2:3000\"")
+            buildConfigField("String", "WS_GATEWAY_URL", "\"ws://10.0.2.2:3007/ws\"")
         }
     }
     compileOptions {
@@ -36,6 +42,7 @@ android {
     }
     buildFeatures {
         compose = true
+        buildConfig = true
     }
 }
 
