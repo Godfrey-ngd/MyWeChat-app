@@ -51,3 +51,36 @@ outputs/
 .idea/**/libraries/
 .idea/**/caches/
 *.orig
+
+### Generated / NDK ###
+gen/
+out/
+obj/
+.cxx/
+cmake-build-*/
+
+### Local config ###
+secrets.properties
+google-services.json
+*.env
+.env.*
+
+### Proguard ###
+proguard/
+mapping.txt
+seeds.txt
+usage.txt
+
+### Test Reports ###
+**/test-results/
+**/reports/
+**/.test/
+coverage/
+
+### Backup files ###
+*~
+*.bak
+*.swp
+*.swo
+
+gradle/wrapper/gradle-wrapper.jar
