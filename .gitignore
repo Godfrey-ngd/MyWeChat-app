@@ -1,0 +1,53 @@
+### IDE ###
+*.iml
+.idea/
+.idea_modules/
+.ipr
+.iws
+.fleet/
+.vscode/
+.vs/
+.settings/
+.cache/
+.DS_Store
+
+### Gradle/Android ###
+.gradle/
+local.properties
+**/build/
+/build/
+/app/build/
+/data/build/
+/domain/build/
+/ui/build/
+.externalNativeBuild/
+.cxx/
+captures/
+**/captures/
+outputs/
+
+### Artifacts ###
+*.apk
+*.aab
+*.aar
+*.ap_
+*.dex
+*.class
+*.so
+*.o
+*.obj
+*.keystore
+*.jks
+*.hprof
+*.log
+
+### Misc ###
+/keystore/
+.kotlin/
+.maven/
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/dictionaries
+.idea/**/libraries/
+.idea/**/caches/
+*.orig
